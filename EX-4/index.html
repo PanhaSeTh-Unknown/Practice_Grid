@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+
+        <div class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h2>Dashboard</h2>
+            </div>
+            <div class="sidebar-menu">
+                <div class="menu-item active">
+                    <i>📊</i>
+                    <span>Dashboard</span>
+                </div>
+                <div class="menu-item">
+                    <i>👥</i>
+                    <span>Users</span>
+                </div>
+                <div class="menu-item">
+                    <i>📈</i>
+                    <span>Analytics</span>
+                </div>
+                <div class="menu-item">
+                    <i>🛒</i>
+                    <span>Products</span>
+                </div>
+                <div class="menu-item">
+                    <i>💬</i>
+                    <span>Messages</span>
+                </div>
+                <div class="menu-item">
+                    <i>⚙️</i>
+                    <span>Settings</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="main-content">
+
+            <header class="header">
+                <div class="header-left">
+                    <button class="menu-toggle" id="menuToggle">☰</button>
+                    <h1>Dashboard Overview</h1>
+                </div>
+                <div class="header-right">
+                    <div class="search-box">
+                        <i>🔍</i>
+                        <input type="text" placeholder="Search...">
+                    </div>
+                    <div class="user-profile">
+                        <div class="user-avatar">S</div>
+                        <span>SeTh</span>
+                    </div>
+                </div>
+            </header>
+
+            <div class="content">
+                <div class="stats-cards">
+                    <div class="stat-card">
+                        <div class="stat-icon blue">
+                            📈
+                        </div>
+                        <div class="stat-info">
+                            <h3>1,254</h3>
+                            <p>Total Visitors</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon green">
+                            💰
+                        </div>
+                        <div class="stat-info">
+                            <h3>$8,542</h3>
+                            <p>Total Revenue</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon pink">
+                            👥
+                        </div>
+                        <div class="stat-info">
+                            <h3>524</h3>
+                            <p>New Users</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon purple">
+                            📊
+                        </div>
+                        <div class="stat-info">
+                            <h3>86%</h3>
+                            <p>Conversion Rate</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="charts-section">
+                    <div class="chart-container">
+                        <div class="chart-header">
+                            <h3>Sales Overview</h3>
+                            <div class="chart-actions">
+                                <select>
+                                    <option>Last 7 Days</option>
+                                    <option>Last 30 Days</option>
+                                    <option>Last 90 Days</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="chart-placeholder">
+                            <div class="bar-chart">
+                                <div class="chart-title">Weekly Sales Performance</div>
+                                <div class="chart-bars">
+                                    <div class="bar-container">
+                                        <div class="bar-label">Mon</div>
+                                        <div class="bar" style="height: 60%;" data-value="$1,200"></div>
+                                    </div>
+                                    <div class="bar-container">
+                                        <div class="bar-label">Tue</div>
+                                        <div class="bar" style="height: 80%;" data-value="$1,600"></div>
+                                    </div>
+                                    <div class="bar-container">
+                                        <div class="bar-label">Wed</div>
+                                        <div class="bar" style="height: 45%;" data-value="$900"></div>
+                                    </div>
+                                    <div class="bar-container">
+                                        <div class="bar-label">Thu</div>
+                                        <div class="bar" style="height: 90%;" data-value="$1,800"></div>
+                                    </div>
+                                    <div class="bar-container">
+                                        <div class="bar-label">Fri</div>
+                                        <div class="bar" style="height: 75%;" data-value="$1,500"></div>
+                                    </div>
+                                    <div class="bar-container">
+                                        <div class="bar-label">Sat</div>
+                                        <div class="bar" style="height: 95%;" data-value="$1,900"></div>
+                                    </div>
+                                    <div class="bar-container">
+                                        <div class="bar-label">Sun</div>
+                                        <div class="bar" style="height: 70%;" data-value="$1,400"></div>
+                                    </div>
+                                </div>
+                                <div class="chart-legend">
+                                    <div class="legend-item">
+                                        <div class="legend-color" style="background-color: #4361ee;"></div>
+                                        <span>Daily Sales</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="chart-container">
+                        <div class="chart-header">
+                            <h3>Traffic Sources</h3>
+                            <div class="chart-actions">
+                                <select>
+                                    <option>This Week</option>
+                                    <option>Last Week</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="chart-placeholder">
+                            <div class="pie-chart">
+                                <div class="chart-title">Traffic Distribution</div>
+                                <div class="chart-content">
+                                    <div class="pie-container">
+                                        <div class="pie-chart-visual">
+                                            <div class="pie-segment direct" style="--percentage: 35; --color: #4361ee;"></div>
+                                            <div class="pie-segment social" style="--percentage: 25; --color: #4cc9f0;"></div>
+                                            <div class="pie-segment search" style="--percentage: 40; --color: #f72585;"></div>
+                                        </div>
+                                        <div class="pie-legend">
+                                            <div class="legend-item">
+                                                <div class="legend-color" style="background-color: #4361ee;"></div>
+                                                <span>Direct (35%)</span>
+                                            </div>
+                                            <div class="legend-item">
+                                                <div class="legend-color" style="background-color: #4cc9f0;"></div>
+                                                <span>Social (25%)</span>
+                                            </div>
+                                            <div class="legend-item">
+                                                <div class="legend-color" style="background-color: #f72585;"></div>
+                                                <span>Search (40%)</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="recent-activity">
+                    <div class="activity-header">
+                        <h3>Recent Activity</h3>
+                    </div>
+                    <ul class="activity-list">
+                        <li class="activity-item">
+                            <div class="activity-icon blue">
+                                👤
+                            </div>
+                            <div class="activity-details">
+                                <h4>New user registered</h4>
+                                <p>John Smith joined the platform</p>
+                            </div>
+                            <div class="activity-time">2 min ago</div>
+                        </li>
+                        <li class="activity-item">
+                            <div class="activity-icon green">
+                                💰
+                            </div>
+                            <div class="activity-details">
+                                <h4>Payment received</h4>
+                                <p>$250 payment from Sarah Johnson</p>
+                            </div>
+                            <div class="activity-time">1 hour ago</div>
+                        </li>
+                        <li class="activity-item">
+                            <div class="activity-icon pink">
+                                🛒
+                            </div>
+                            <div class="activity-details">
+                                <h4>New order placed</h4>
+                                <p>Order #4582 from Michael Brown</p>
+                            </div>
+                            <div class="activity-time">3 hours ago</div>
+                        </li>
+                        <li class="activity-item">
+                            <div class="activity-icon blue">
+                                📊
+                            </div>
+                            <div class="activity-details">
+                                <h4>Report generated</h4>
+                                <p>Monthly sales report is ready</p>
+                            </div>
+                            <div class="activity-time">5 hours ago</div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
